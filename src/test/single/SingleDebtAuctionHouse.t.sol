@@ -65,7 +65,7 @@ contract Gal {
 contract SAFEEnginish is DSDelegateToken('', '') {
     uint constant ONE = 10 ** 27;
     function transferInternalCoins(address src, address dst, uint rad) public {
-        super.transferFrom(src, dst, rad);
+         super.transferFrom(src, dst, rad);
     }
     function approveSAFEModification(address usr) public {
          super.approve(usr);

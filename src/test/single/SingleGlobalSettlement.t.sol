@@ -1,4 +1,4 @@
-// GlobalSettlement.t.sol
+// SingleGlobalSettlement.t.sol
 
 // Copyright (C) 2017  DappHub, LLC
 // Copyright (C) 2018 Rain <rainbreak@riseup.net>
